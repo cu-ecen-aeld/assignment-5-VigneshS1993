@@ -1,0 +1,91 @@
+Running test with user vignesh
+Executing assignment test script
+starting test with SKIP_BUILD  and DO_VALIDATE 
+~/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2 ~/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2/assignment-autotest/test/assignment5-buildroot
+Private key is not set, attempts to clone may fail
+Or CI environment may have setup SSH authentication already...
+Running as:
+vignesh
+# github.com:22 SSH-2.0-c5d61b3
+# github.com:22 SSH-2.0-c5d61b3
+# github.com:22 SSH-2.0-c5d61b3
+# github.com:22 SSH-2.0-cb24e083
+# github.com:22 SSH-2.0-c5d61b3
+Added known host github.com:
+Running build.sh for the first time
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+MISSING BUILDROOT CONFIGURATION FILE
+USING base_external/configs/aesd_qemu_defconfig
+make: Entering directory '/home/vignesh/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2/buildroot'
+make: Leaving directory '/home/vignesh/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2/buildroot'
+make: *** No rule to make target 'defconfig'.  Stop.
+[0;31mValidation Error:Build script failed with error 2[0m
+~/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2/assignment-autotest/test/assignment5-buildroot
+build step complete with status 0
+Validation errors :Build script failed with error 2
+Starting validation step
+~/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2 ~/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2/assignment-autotest/test/assignment5-buildroot
+Executing runqemu.sh in background
+./runqemu.sh: line 8: qemu-system-aarch64: command not found
+Host [localhost]:10022 not found in /home/vignesh/.ssh/known_hosts
+Waiting for qemu to startup
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+still waiting for qemu to startup... last attempt returned 127 with output 
+script-helpers: line 22: sshpass: command not found
+Running test with user vignesh
+Executing assignment test script
+~/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2/assignment-autotest/test/assignment1 ~/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2
+./assignment-autotest/test/assignment1/assignment-test.sh: line 8: pushd: /home/vignesh/Documents/Coursera_courses/LInux_advanced/Assignments/Assignment_5_p2/finder-app: No such file or directory
+./assignment-autotest/test/assignment1/assignment-test.sh: line 10: ./writer.sh: No such file or directory
+[0;31mValidation Error:writer.sh should have exited with return value 1 if no parameters were specified[0m
+./assignment-autotest/test/assignment1/assignment-test.sh: line 16: ./writer.sh: No such file or directory
+[0;31mValidation Error:writer.sh should have exited with return value 1 if write string is not specified[0m
+./assignment-autotest/test/assignment1/assignment-test.sh: line 23: ./finder-test.sh: No such file or directory
+[0;31mValidation Error:finder-test.sh execution for default directory failed with return code 127[0m
+./assignment-autotest/test/assignment1/assignment-test.sh: line 31: ./finder-test.sh: No such file or directory
+[0;31mValidation Error:finder-test.sh execution for random directory failed with return code 127[0m
+Validation failed with error list :writer.sh should have exited with return value 1 if no parameters were specified:writer.sh should have exited with return value 1 if write string is not specified:finder-test.sh execution for default directory failed with return code 127:finder-test.sh execution for random directory failed with return code 127
+Test of assignment assignment1 failed with rc=1
